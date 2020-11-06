@@ -1,4 +1,4 @@
-Welcome to the Scrum-Patterns wiki!
+
 **Team Sprint **
 
 [Ссылка с описанием](https://www.scrumbook.org/product-organization-pattern-language/development-team/team-sprint.html)
